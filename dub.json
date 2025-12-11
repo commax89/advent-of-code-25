@@ -1,0 +1,9 @@
+{
+	"authors": [
+		"Marco Comerci"
+	],
+	"copyright": "Copyright © 2025, Marco Comerci",
+	"description": "Advent of code done in D",
+	"license": "GPL-3.0-or-later",
+	"name": "advent-of-code-25"
+}
